@@ -1,0 +1,6 @@
+{
+  "name": "Talking Sahur",
+  "description": "Interactive parody talking wooden slit drum game with synthesized wood sounds, voice repeat, and a simulated prank pop-up.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
